@@ -1,0 +1,214 @@
+.body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #323232;
+    color: #ECE8E5;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    height: 100%;
+    overflow: hidden;
+}
+
+#_dash-app-content {
+    height: 100%;
+}
+
+.container {
+    display: flex; 
+    width: 100vw; 
+    height: 100vh; 
+}
+
+.column {
+    text-align: center; 
+    padding: 20px; 
+    height: 100vh;
+    overflow: hidden;
+}
+
+.col4 {
+    border-right: 12px solid #ECE8E5;
+    text-align: center;
+    min-height: 100vh;
+    max-height: 100vh;
+    overflow-y: auto;
+}
+
+.col6 {
+    width: 50%;
+    overflow-y: auto; 
+    text-align: center;
+    height: 100vh;
+    padding-bottom: 100px;
+}
+
+.col2 {
+    width: 15%;
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.accordion {
+    width: 80%;
+    margin: 0 auto 50px auto; 
+}
+
+.accordion .accordion-button {
+    background-color: #ECE8E5; 
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.accordion .accordion-button:not(.collapsed) {
+    background-color: #d9d9d9; 
+    color: black; 
+    box-shadow: none; 
+}
+
+.accordion .accordion-body {
+    background-color: #ECE8E5; 
+    font-size: 1.1rem;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+    
+    background-color: transparent;
+    border: 7.5px solid #ECE8E5;  
+    color: #ECE8E5;           
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 4.5rem;
+    
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.box:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.Select-control {
+    align-items: center;
+    background-color: #ECE8E5 !important;
+    border: 3px solid black !important;
+    border-radius: 15px !important;
+    box-shadow: none !important;
+    padding: 2px;
+
+    height: 36px !important;              
+    min-height: 36px !important;
+    width: 100%;
+}
+
+.Select-placeholder, .Select-value-label {
+    color: black !important;
+    font-weight: bold;
+    padding-left: 10px;
+
+    line-height: 30px !important;
+    height: 30px !important;
+    font-size: 0.9rem !important;
+}
+
+.Select-menu-outer {
+    border: 3px solid black !important;   
+    border-radius: 0 0 15px 15px !important; 
+    background-color: #ECE8E5 !important; 
+    color: black !important; 
+    margin-top: -3px;
+    font-size: 0.9rem !important;
+}
+
+.button {
+    border: 4px solid black !important;
+    border-radius: 15px !important;
+    
+    background-color: #ECE8E5 !important;
+    color: black !important;
+    
+    font-size: 1.2rem !important;
+    transition: transform 0.1s ease;
+}
+
+.button:hover {
+    background-color: #ffffff !important;
+    transform: scale(1.02);
+}
+
+.gallery-image-hover:hover {
+    transform: scale(1.05);
+    border-color: #555 !important;
+    opacity: 0.9;
+}
+
+.breaker {
+    border: none;
+    height: 10px;
+    background-color: #ECE8E5;
+    border-radius: 10px;
+    width:80%;
+    margin: 30px auto;
+    opacity: 1;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+#output-image-upload > div {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+/* --- Slider Styling --- */
+.rc-slider-track {
+    background-color: black !important;
+}
+.rc-slider-rail {
+    background-color: #999 !important; /* Dark grey for contrast against black track */
+}
+.rc-slider-step {
+    background-color: transparent !important;
+}
+.rc-slider-handle {
+    border: 2px solid black !important;
+    background-color: black !important;
+    opacity: 1 !important;
+}
+.rc-slider-handle:hover, .rc-slider-handle:active, .rc-slider-handle:focus {
+    border-color: black !important;
+    box-shadow: 0 0 5px black !important;
+}
+.rc-slider-dot {
+    border-color: black !important;
+    background-color: #ECE8E5 !important; /* Match background */
+}
+.rc-slider-dot-active {
+    border-color: black !important;
+    background-color: black !important;
+}
+.rc-slider-mark-text {
+    color: black !important;
+    font-weight: bold !important;
+}
+.rc-slider-mark-text-active {
+    color: black !important;
+}
